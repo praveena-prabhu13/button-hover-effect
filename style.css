@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f4f4f4;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ----- Button Styling ----- */
+.hover-btn {
+    background: #007bff;      /* Solid background */
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    
+    transition: background 0.3s ease, 
+                transform 0.3s ease;   /* Smooth hover effect */
+}
+
+/* ----- Hover Effect ----- */
+.hover-btn:hover {
+    background: #0056b3;    /* Color change */
+    transform: scale(1.05); /* Slight scale-up */
+}
